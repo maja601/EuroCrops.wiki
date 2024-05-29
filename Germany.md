@@ -31,7 +31,9 @@ Data from 2021:
 ## North Rhine Westphalia
 
 ### Source
-Partial payments requested and found eligible in NRW [Internet]. Geoportal; 2022 [accessed 2022 Apr 20]. Available from: http://data.europa.eu/88u/dataset/df87de28-6560-4303-be56-2586623bd5dd
+Partial payments requested and found eligible in NRW [Internet]. Geoportal; 2022 [accessed 2022 Apr 20]. Available from: http://data.europa.eu/88u/dataset/df87de28-6560-4303-be56-2586623bd5dd (Current Year)
+
+[NRW geoportal](https://www.opengeodata.nrw.de/produkte/umwelt_klima/bodennutzung/landwirtschaft/) (Historic data: 2019-2023)
 
 ### License Terms
 [Data licence Germany – attribution – Version 2.0](https://www.govdata.de/dl-de/by-2-0)
