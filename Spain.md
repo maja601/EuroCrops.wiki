@@ -61,3 +61,24 @@ Data from 2021:
 996,679 unique parcels
 
 <p align="center"><img width=100% src="https://user-images.githubusercontent.com/33942086/205454046-032c597b-cae4-410e-bd01-56dea0ea6405.png"></p>
+
+
+For all of Spain:
+[FEGA](https://www.fega.gob.es/atom/)
+
+Permissions:
+7. No se autoriza la redistribución ni la comercialización de la información geoespacial de
+la base de datos del SIGPAC sin haberle aportado valor añadido.
+8. Se autoriza la redistribución y la comercialización de la información geoespacial de la
+base de datos del SIGPAC que haya sido sometida a cualquier proceso previo de
+transformación que dé lugar a nuevos productos o servicios de valor añadido, en los
+términos establecidos en el artículo 21 del Real Decreto Legislativo 1/1996, de 12 de abril,
+por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual. Se autoriza el
+uso de la información SIGPAC embebida en aplicaciones, comerciales o no, como apoyo
+visual y base cartográfica o como dato de partida para generar nueva información o
+proporcionar servicios de valor añadido. Específicamente se autoriza el uso en el marco de
+los sistemas de información de las explotaciones agrícolas, ganaderas o forestales y en
+herramientas de agricultura de precisión.
+
+7. The redistribution or commercialization of the geospatial information in the SIGPAC database is not authorized without having provided added value.
+8. The redistribution and commercialization of geospatial information from the SIGPAC database that has been subjected to any prior transformation process that gives rise to new value-added products or services is authorized, under the terms established in article 21. of Royal Legislative Decree 1/1996, of April 12, which approves the consolidated text of the Intellectual Property Law. The use of SIGPAC information embedded in applications, commercial or not, as visual support and cartographic base or as starting data to generate new information or provide value-added services is authorized. Specifically, its use is authorized within the framework of the information systems of agricultural, livestock or forestry farms and in precision agriculture tools.
