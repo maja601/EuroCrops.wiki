@@ -62,13 +62,15 @@ Data from 2021:
 
 <p align="center"><img width=100% src="https://user-images.githubusercontent.com/33942086/205454046-032c597b-cae4-410e-bd01-56dea0ea6405.png"></p>
 
-
+## Data Source
 For all of Spain:
 [FEGA](https://www.fega.gob.es/atom/)
 
-Permissions:
+## License Terms
+
 7. No se autoriza la redistribución ni la comercialización de la información geoespacial de
 la base de datos del SIGPAC sin haberle aportado valor añadido.
+
 8. Se autoriza la redistribución y la comercialización de la información geoespacial de la
 base de datos del SIGPAC que haya sido sometida a cualquier proceso previo de
 transformación que dé lugar a nuevos productos o servicios de valor añadido, en los
