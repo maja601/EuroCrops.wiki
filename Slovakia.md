@@ -40,7 +40,7 @@ _License: No License Provided_
 | Shape_Area                           | area (in sq m)                        |
 
 ## Available years
-2016-2024
+2018-2024
 
 ## Largest classes and stats
 Data from 2021:
