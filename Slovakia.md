@@ -1,5 +1,6 @@
 ## Data Source
-- Directly from [Národné poľnohospodárske a potravinárske centrum](http://www.nppc.sk/index.php/sk/) (recommended)
+- From [data.slovensko.sk](https://data.slovensko.sk/datasety/cc261225-7153-44a3-8ebf-05af207515c9) (recommended)
+- Directly from [Národné poľnohospodárske a potravinárske centrum](http://www.nppc.sk/index.php/sk/) 
 - [data.europa.eu](https://data.europa.eu/data/datasets/4c408849-80e9-41a2-8c93-08a65b7ce4fb?locale=sk) (As far as we know, the description of the culture is missing and the data is coarser in general)
 ## License Terms
 > Licencia: Neposkytnutá žiadna licencia
@@ -39,7 +40,7 @@ _License: No License Provided_
 | Shape_Area                           | area (in sq m)                        |
 
 ## Available years
-2020, 2021, 2022
+2016-2024
 
 ## Largest classes and stats
 Data from 2021:
