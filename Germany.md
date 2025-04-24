@@ -97,3 +97,18 @@ other restrictions:
 
 ### Available years
 2023
+
+
+## Baden-Württemberg
+### Source
+[WFS Link from Ministerium für Ländlichen Raum und Verbraucherschutz Baden-Württemberg] (https://owsproxy.lgl-bw.de/owsproxy/wfs/WFS_LW-BW_FIONA_Flaecheninformation)
+[Meta info Link](https://metadaten.geoportal-bw.de/geonetwork/srv/api/records/7c1ae842-c92a-45d3-8fee-6bf6c7d58485#:~:text=Map-,WFS%20Fl%C3%A4cheninformationen%20und%20Online%2DAntrag%20Baden%2DW%C3%BCrttemberg%20(FIONA),des%20Gemeinsamen%20Antrages%20gemeldeten%20Nutzung.)
+
+### License
+Es gelten die Lizenzbedingungen „Datenlizenz Deutschland - Namensnennung - Version 2.0“ bzw. „dl-de/by-2-0” ( https://www.govdata.de/dl-de/by-2-0 ) mit den dort geforderten Angaben zum Quellenvermerk. Als Rechteinhaber und Bereitsteller ist die Datenhaltende Stelle, sowie das Jahr des Datenbezugs in Klammern anzugeben. Beispiel für Quellenvermerk: "Datengrundlage: MLR (2024),Datenlizenz Deutschland - Namensnennung - Version 2.0, https://mlr.baden-wuerttemberg.de/".
+
+The license conditions “Datenlizenz Deutschland - Namensnennung - Version 2.0” or “dl-de/by-2-0” ( https://www.govdata.de/dl-de/by-2-0 ) apply with the required information on the source citation. The rights holder and provider must be indicated as the data holder and the year in which the data was obtained in brackets. Example of source reference: “Data basis: MLR (2024),Data license Germany - Attribution - Version 2.0, https://mlr.baden-wuerttemberg.de”.
+
+
+### Available years
+2022
