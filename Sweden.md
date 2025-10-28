@@ -1,5 +1,5 @@
 ## Data Source
-Obtained from the [Swedish Board of Agriculture](https://djur.jordbruksverket.se/swedishboardofagriculture.4.6621c2fb1231eb917e680002462.html)
+Obtained from the [Swedish Board of Agriculture](https://jordbruksverket.se/e-tjanster-databaser-och-appar/e-tjanster-och-databaser-stod/kartor-och-gis#h-Laddanerkartskikt)
 ## License Terms
 [Attribution 4.0 International (CC BY 4.0) ](https://creativecommons.org/licenses/by/4.0/)
 
