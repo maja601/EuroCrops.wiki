@@ -23,7 +23,7 @@ Crop Codes to Crop Names from [Swedish Board of Agriculture](https://jordbruksve
 | SHAPE_LEN                            | perimeter                             |
 
 ## Available years
-2020, 2021
+2015- 2024
 
 ## Largest classes and stats
 Data from 2021:
