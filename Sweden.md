@@ -1,5 +1,7 @@
 ## Data Source
 Obtained from the [Swedish Board of Agriculture](https://jordbruksverket.se/e-tjanster-databaser-och-appar/e-tjanster-och-databaser-stod/kartor-och-gis#h-Laddanerkartskikt)
+Crop Codes to Crop Names from [Swedish Board of Agriculture](https://jordbruksverket.se/stod/jordbruk-tradgard-och-rennaring/sam-ansokan-och-allmant-om-jordbrukarstoden/grodkoder)
+
 ## License Terms
 [Attribution 4.0 International (CC BY 4.0) ](https://creativecommons.org/licenses/by/4.0/)
 
